@@ -6,7 +6,7 @@
 
 // #1 (Core) - The Script Tag
 // console.log a message when the page loads
-
+console.log("Portfolio loaded!")
 
 // #2 (Core) - Using the DOM
 // use document.getElementById to put text on the page
