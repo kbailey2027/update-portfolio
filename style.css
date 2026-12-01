@@ -1,0 +1,46 @@
+/* =========================================
+   style.css - My Portfolio
+   Fill in each section. Delete these hints when done.
+   ========================================= */
+
+/* ===== GENERAL / BODY =====
+   font-family (with a backup), colors, max-width, margin: auto */
+body {
+
+}
+
+/* ===== HEADINGS & TEXT =====
+   different font-size for headings and paragraphs */
+
+
+/* ===== NAV BAR =====
+   display: flex; no underline on links; :hover effect */
+nav {
+
+}
+
+nav a {
+
+}
+
+nav a:hover {
+
+}
+
+/* ===== CLASSES & IDs =====
+   style at least 2 classes (.something) and 1 id (#something) */
+
+
+/* ===== IMAGES =====
+   max-width or width so they are not giant */
+img {
+
+}
+
+/* ===== FOOTER ===== */
+footer {
+
+}
+
+/* ===== EXTRAS (pick 2) =====
+   box-shadow, transition, @media, :root variables, .active, gradient */
