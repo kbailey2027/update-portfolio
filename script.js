@@ -6,11 +6,11 @@
 
 // #1 (Core) - The Script Tag
 // console.log a message when the page loads
-console.log("Portfolio loaded!")
+console.log("Portfolio loaded!");
 
 // #2 (Core) - Using the DOM
 // use document.getElementById to put text on the page
-
+document.getElementById("year").innerHTML = "2026";
 
 // #3 (Core) - Functions in HTML
 // a function that changes a color; call it from a button's onclick
