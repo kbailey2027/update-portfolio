@@ -18,7 +18,17 @@ document.getElementById("year").innerHTML = "2026";
 
 // #4 (Standard) - Creating Elements
 // build a list with document.createElement + appendChild
+let skillsElem = document.getElementById("skills");
+let skills = ["JavaScript & TypeScript", "HTML", "CSS", "Node.js", "C", "C++", "Python"];
 
+if (skillsElem) {
+    let buffer;
+    for (let i = 0; i < skills.length; i++) {
+        buffer = document.createElement("li");
+        buffer.innerHTML = skills[i];
+        skillsElem.appendChild(buffer);
+    }
+}
 
 // #5 (Standard) - Styling Elements
 // a light/dark mode button that changes .style
