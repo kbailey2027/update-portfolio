@@ -14,7 +14,10 @@ document.getElementById("year").innerHTML = "2026";
 
 // #3 (Core) - Functions in HTML
 // a function that changes a color; call it from a button's onclick
-
+function showMore() {
+    let element = document.getElementById("more");
+    element.hidden = element.hidden !== true;
+}
 
 // #4 (Standard) - Creating Elements
 // build a list with document.createElement + appendChild
@@ -32,7 +35,18 @@ if (skillsElem) {
 
 // #5 (Standard) - Styling Elements
 // a light/dark mode button that changes .style
-
+let darkMode = false;
+function toggleDarkMode() {
+    if (darkMode === false) {
+        document.body.style.backgroundColor = "#1a1a2e";
+        document.body.style.color = "white";
+        darkMode = true;
+    } else {
+        document.body.style.backgroundColor = "";
+        document.body.style.color = "";
+        darkMode = false;
+    }
+}
 
 // #6 (Standard) - This Keyword
 // click a box or card to highlight it using this
