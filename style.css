@@ -6,7 +6,9 @@
 /* ===== GENERAL / BODY =====
    font-family (with a backup), colors, max-width, margin: auto */
 body {
-
+    font-family: "Adwaita Sans", Arial, sans-serif;
+    background-color: lightcyan;
+    color: black;
 }
 
 /* ===== HEADINGS & TEXT =====

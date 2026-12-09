@@ -50,7 +50,10 @@ function toggleDarkMode() {
 
 // #6 (Standard) - This Keyword
 // click a box or card to highlight it using this
-
+function showDetails(card, details) {
+    card.style.backgroundColor = "#ffe8ec";
+    card.innerHTML = details;
+}
 
 // Challenge (optional extra credit): keyboard shortcut, setInterval animation,
 // hidden nav / moving box, random fun fact with Math.random
