@@ -7,8 +7,11 @@
    font-family (with a backup), colors, max-width, margin: auto */
 body {
     font-family: "Adwaita Sans", Arial, sans-serif;
-    background-color: lightcyan;
+    background-color: white;
     color: black;
+    max-width: 800px;
+    margin: auto;
+    padding: 0 16px;
 }
 
 /* ===== HEADINGS & TEXT =====
@@ -18,15 +21,21 @@ body {
 /* ===== NAV BAR =====
    display: flex; no underline on links; :hover effect */
 nav {
-
+    display: flex;
+    gap: 16px;
+    justify-content: space-around;
+    background-color: black;
+    padding: 24px 32px;
+    margin-top: 10px;
 }
 
 nav a {
-
+    color: white;
+    text-decoration: none;
 }
 
 nav a:hover {
-
+    color: #e94560;
 }
 
 /* ===== CLASSES & IDs =====
