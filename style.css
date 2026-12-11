@@ -40,12 +40,30 @@ nav a:hover {
 
 /* ===== CLASSES & IDs =====
    style at least 2 classes (.something) and 1 id (#something) */
+#hero {
+    text-align: center;
+}
 
+.intro {
+    text-align: center;
+    font-size: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin: 12px 0;
+}
 
 /* ===== IMAGES =====
    max-width or width so they are not giant */
 img {
-
+    max-width: 200px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 30%;
 }
 
 /* ===== FOOTER ===== */
